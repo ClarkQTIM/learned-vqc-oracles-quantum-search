@@ -1,0 +1,82 @@
+{
+  "event": "2026 Iran War (Operation Epic Fury)",
+  "start": "2026-03-01",
+  "end": "2026-03-22",
+  "T": 105,
+  "splits": {
+    "train": [
+      0,
+      63
+    ],
+    "val": [
+      63,
+      84
+    ],
+    "test": [
+      84,
+      105
+    ]
+  },
+  "assets": [
+    {
+      "index": 0,
+      "ticker": "LMT",
+      "name": "Lockheed Martin",
+      "regime": "defense_winner"
+    },
+    {
+      "index": 1,
+      "ticker": "XOM",
+      "name": "ExxonMobil",
+      "regime": "energy_winner"
+    },
+    {
+      "index": 2,
+      "ticker": "CVX",
+      "name": "Chevron",
+      "regime": "energy_winner"
+    },
+    {
+      "index": 3,
+      "ticker": "RTX",
+      "name": "Raytheon",
+      "regime": "defense_winner"
+    },
+    {
+      "index": 4,
+      "ticker": "GLD",
+      "name": "Gold ETF",
+      "regime": "safe_haven"
+    },
+    {
+      "index": 5,
+      "ticker": "DAL",
+      "name": "Delta Airlines",
+      "regime": "travel_loser"
+    },
+    {
+      "index": 6,
+      "ticker": "UAL",
+      "name": "United Airlines",
+      "regime": "travel_loser"
+    },
+    {
+      "index": 7,
+      "ticker": "ABNB",
+      "name": "Airbnb",
+      "regime": "travel_loser"
+    },
+    {
+      "index": 8,
+      "ticker": "MAR",
+      "name": "Marriott",
+      "regime": "travel_loser"
+    },
+    {
+      "index": 9,
+      "ticker": "JPM",
+      "name": "JP Morgan",
+      "regime": "broad_market"
+    }
+  ]
+}

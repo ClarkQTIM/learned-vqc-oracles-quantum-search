@@ -1,0 +1,178 @@
+{
+  "random": {
+    "label": "Random",
+    "final_gain_mean": -0.8,
+    "final_gain_std": 9.51,
+    "accuracy": 49.56,
+    "mean_oracle_calls": 0.0,
+    "mean_reward": -0.0088
+  },
+  "argmax": {
+    "label": "Argmax",
+    "final_gain_mean": 65.0,
+    "final_gain_std": 0.0,
+    "accuracy": 85.71,
+    "mean_oracle_calls": 10.0,
+    "mean_reward": 0.7143
+  },
+  "grover_kG1": {
+    "label": "Grover $k_G=1$",
+    "final_gain_mean": 48.12,
+    "final_gain_std": 5.43,
+    "accuracy": 76.44,
+    "mean_oracle_calls": 1.0,
+    "mean_reward": 0.5288
+  },
+  "grover_kG2": {
+    "label": "Grover $k_G=2$",
+    "final_gain_mean": 55.6,
+    "final_gain_std": 3.76,
+    "accuracy": 80.55,
+    "mean_oracle_calls": 2.0,
+    "mean_reward": 0.611
+  },
+  "grover_kG3": {
+    "label": "Grover $k_G=3$",
+    "final_gain_mean": 17.64,
+    "final_gain_std": 8.57,
+    "accuracy": 59.69,
+    "mean_oracle_calls": 3.0,
+    "mean_reward": 0.1938
+  },
+  "dh_f_1_1": {
+    "label": "DH $k_{DH}=1,k_G=1$",
+    "final_gain_mean": 17.08,
+    "final_gain_std": 9.97,
+    "accuracy": 59.38,
+    "mean_oracle_calls": 1.0,
+    "mean_reward": 0.1877
+  },
+  "dh_f_1_2": {
+    "label": "DH $k_{DH}=1,k_G=2$",
+    "final_gain_mean": 17.72,
+    "final_gain_std": 9.12,
+    "accuracy": 59.74,
+    "mean_oracle_calls": 2.0,
+    "mean_reward": 0.1947
+  },
+  "dh_f_1_3": {
+    "label": "DH $k_{DH}=1,k_G=3$",
+    "final_gain_mean": 18.8,
+    "final_gain_std": 9.65,
+    "accuracy": 60.33,
+    "mean_oracle_calls": 3.0,
+    "mean_reward": 0.2066
+  },
+  "dh_f_2_1": {
+    "label": "DH $k_{DH}=2,k_G=1$",
+    "final_gain_mean": 24.72,
+    "final_gain_std": 8.37,
+    "accuracy": 63.58,
+    "mean_oracle_calls": 2.0,
+    "mean_reward": 0.2716
+  },
+  "dh_f_2_2": {
+    "label": "DH $k_{DH}=2,k_G=2$",
+    "final_gain_mean": 27.36,
+    "final_gain_std": 7.97,
+    "accuracy": 65.03,
+    "mean_oracle_calls": 4.0,
+    "mean_reward": 0.3007
+  },
+  "dh_f_2_3": {
+    "label": "DH $k_{DH}=2,k_G=3$",
+    "final_gain_mean": 25.92,
+    "final_gain_std": 7.76,
+    "accuracy": 64.24,
+    "mean_oracle_calls": 6.0,
+    "mean_reward": 0.2848
+  },
+  "dh_f_3_1": {
+    "label": "DH $k_{DH}=3,k_G=1$",
+    "final_gain_mean": 29.12,
+    "final_gain_std": 9.21,
+    "accuracy": 66.0,
+    "mean_oracle_calls": 3.0,
+    "mean_reward": 0.32
+  },
+  "dh_f_3_2": {
+    "label": "DH $k_{DH}=3,k_G=2$",
+    "final_gain_mean": 32.52,
+    "final_gain_std": 7.37,
+    "accuracy": 67.87,
+    "mean_oracle_calls": 6.0,
+    "mean_reward": 0.3574
+  },
+  "dh_f_3_3": {
+    "label": "DH $k_{DH}=3,k_G=3$",
+    "final_gain_mean": 31.2,
+    "final_gain_std": 7.32,
+    "accuracy": 67.14,
+    "mean_oracle_calls": 9.0,
+    "mean_reward": 0.3429
+  },
+  "dh_zero": {
+    "label": "DH zero",
+    "final_gain_mean": 40.84,
+    "final_gain_std": 7.35,
+    "accuracy": 72.44,
+    "mean_oracle_calls": 3.0,
+    "mean_reward": 0.4488
+  },
+  "dh_random": {
+    "label": "DH random",
+    "final_gain_mean": 41.6,
+    "final_gain_std": 7.62,
+    "accuracy": 72.86,
+    "mean_oracle_calls": 6.606,
+    "mean_reward": 0.4571
+  },
+  "dh_zero_1": {
+    "label": "DH zero $k_{DH}=1$",
+    "final_gain_mean": 23.12,
+    "final_gain_std": 7.79,
+    "accuracy": 62.7,
+    "mean_oracle_calls": 1.0,
+    "mean_reward": 0.2541
+  },
+  "dh_random_1": {
+    "label": "DH random $k_{DH}=1$",
+    "final_gain_mean": 18.72,
+    "final_gain_std": 7.78,
+    "accuracy": 60.29,
+    "mean_oracle_calls": 2.222,
+    "mean_reward": 0.2057
+  },
+  "dh_zero_2": {
+    "label": "DH zero $k_{DH}=2$",
+    "final_gain_mean": 33.76,
+    "final_gain_std": 8.59,
+    "accuracy": 68.55,
+    "mean_oracle_calls": 2.0,
+    "mean_reward": 0.371
+  },
+  "dh_random_2": {
+    "label": "DH random $k_{DH}=2$",
+    "final_gain_mean": 34.16,
+    "final_gain_std": 9.6,
+    "accuracy": 68.77,
+    "mean_oracle_calls": 4.416,
+    "mean_reward": 0.3754
+  },
+  "dh_zero_3": {
+    "label": "DH zero $k_{DH}=3$",
+    "final_gain_mean": 40.84,
+    "final_gain_std": 7.35,
+    "accuracy": 72.44,
+    "mean_oracle_calls": 3.0,
+    "mean_reward": 0.4488
+  },
+  "dh_random_3": {
+    "label": "DH random $k_{DH}=3$",
+    "final_gain_mean": 41.6,
+    "final_gain_std": 7.62,
+    "accuracy": 72.86,
+    "mean_oracle_calls": 6.606,
+    "mean_reward": 0.4571
+  }
+}

@@ -1,0 +1,171 @@
+======================================================================
+GROVER DIAGNOSTIC
+τ=0.690  k_G=1  running 8 times per timestep
+======================================================================
+
+  Timestep t=0  |  τ=0.690  |  k_G=1
+  Asset         Score    ≥τ?   True label
+  ------------------------------------------
+  asset_0      0.7127     ✓            ↑
+  asset_1      0.8040     ✓            ↓
+  asset_2      0.2241     ✗            ↓
+  asset_3      0.2691     ✗            ↑
+  asset_4      0.1860     ✗            ↓
+  asset_5      0.1936     ✗            ↑
+  asset_6      0.6182     ✗            ↑
+  asset_7      0.5803     ✗            ↓
+  asset_8      0.3992     ✗            ↓
+  asset_9      0.7127     ✓            ↑
+
+  M=3/10 assets pass τ  |  P(success | k_G=1, M=3, N=10) = 0.9720
+
+  Running Grover 8 times:
+  Run     Selected    Score  In passing set?   Reward
+  ----------------------------------------------------
+  1     asset_1      0.8040            yes ✓       -1  ✓ success
+  2     asset_1      0.8040            yes ✓       -1  ✓ success
+  3     asset_0      0.7127            yes ✓       +1  ✓ success
+  4     asset_2      0.2241             NO ✗       -1  ✗ failure
+  5     asset_9      0.7127            yes ✓       +1  ✓ success
+  6     asset_9      0.7127            yes ✓       +1  ✓ success
+  7     asset_1      0.8040            yes ✓       -1  ✓ success
+  8     asset_1      0.8040            yes ✓       -1  ✓ success
+
+  True argmax: asset_1 (score=0.8040, reward=↓)
+
+  Timestep t=45  |  τ=0.690  |  k_G=1
+  Asset         Score    ≥τ?   True label
+  ------------------------------------------
+  asset_0      0.5988     ✗            ↑
+  asset_1      0.7189     ✓            ↑
+  asset_2      0.2582     ✗            ↓
+  asset_3      0.2248     ✗            ↓
+  asset_4      0.8085     ✓            ↑
+  asset_5      0.7704     ✓            ↑
+  asset_6      0.4065     ✗            ↑
+  asset_7      0.6290     ✗            ↓
+  asset_8      0.3331     ✗            ↓
+  asset_9      0.6199     ✗            ↑
+
+  M=3/10 assets pass τ  |  P(success | k_G=1, M=3, N=10) = 0.9720
+
+  Running Grover 8 times:
+  Run     Selected    Score  In passing set?   Reward
+  ----------------------------------------------------
+  1     asset_1      0.7189            yes ✓       +1  ✓ success
+  2     asset_5      0.7704            yes ✓       +1  ✓ success
+  3     asset_4      0.8085            yes ✓       +1  ✓ success
+  4     asset_4      0.8085            yes ✓       +1  ✓ success
+  5     asset_5      0.7704            yes ✓       +1  ✓ success
+  6     asset_4      0.8085            yes ✓       +1  ✓ success
+  7     asset_4      0.8085            yes ✓       +1  ✓ success
+  8     asset_5      0.7704            yes ✓       +1  ✓ success
+
+  True argmax: asset_4 (score=0.8085, reward=↑)
+
+  Timestep t=90  |  τ=0.690  |  k_G=1
+  Asset         Score    ≥τ?   True label
+  ------------------------------------------
+  asset_0      0.7849     ✓            ↑
+  asset_1      0.5413     ✗            ↓
+  asset_2      0.4659     ✗            ↓
+  asset_3      0.3567     ✗            ↑
+  asset_4      0.3290     ✗            ↓
+  asset_5      0.3428     ✗            ↓
+  asset_6      0.4755     ✗            ↓
+  asset_7      0.4431     ✗            ↑
+  asset_8      0.3802     ✗            ↓
+  asset_9      0.6367     ✗            ↓
+
+  M=1/10 assets pass τ  |  P(success | k_G=1, M=1, N=10) = 0.6760
+
+  Running Grover 8 times:
+  Run     Selected    Score  In passing set?   Reward
+  ----------------------------------------------------
+  1     asset_0      0.7849            yes ✓       +1  ✓ success
+  2     asset_2      0.4659             NO ✗       -1  ✗ failure
+  3     asset_7      0.4431             NO ✗       +1  ✗ failure
+  4     asset_1      0.5413             NO ✗       -1  ✗ failure
+  5     asset_0      0.7849            yes ✓       +1  ✓ success
+  6     asset_6      0.4755             NO ✗       -1  ✗ failure
+  7     asset_2      0.4659             NO ✗       -1  ✗ failure
+  8     asset_3      0.3567             NO ✗       +1  ✗ failure
+
+  True argmax: asset_0 (score=0.7849, reward=↑)
+
+
+======================================================================
+DÜRR–HØYER DIAGNOSTIC
+k_DH=10  k_G_inner=1  oracle calls per decision = 10  (argmax = 10)
+======================================================================
+
+  Timestep t=0  |  k_DH=10  |  k_G_inner=1
+  All scores: asset_0=0.713  asset_1=0.804  asset_2=0.224  asset_3=0.269  asset_4=0.186  asset_5=0.194  asset_6=0.618  asset_7=0.580  asset_8=0.399  asset_9=0.713
+
+  Start : asset_9 (score=0.7127)
+  Argmax: asset_1 (score=0.8040)
+
+  Round   Threshold  M beating it  P(success) Outcome                        Current best
+  --------------------------------------------------------------------------------
+  1          0.7127             1      0.6760 success → asset_1 (score=0.8040) asset_1 ← ARGMAX
+  2          0.8040             0           — at maximum, stopping           asset_1 ✓
+
+  Final : asset_1 (score=0.8040, reward=-1, = argmax ✓)
+  Oracle calls: 10 × 1 = 10  (argmax would cost 10)
+
+  Timestep t=45  |  k_DH=10  |  k_G_inner=1
+  All scores: asset_0=0.599  asset_1=0.719  asset_2=0.258  asset_3=0.225  asset_4=0.809  asset_5=0.770  asset_6=0.407  asset_7=0.629  asset_8=0.333  asset_9=0.620
+
+  Start : asset_3 (score=0.2248)
+  Argmax: asset_4 (score=0.8085)
+
+  Round   Threshold  M beating it  P(success) Outcome                        Current best
+  --------------------------------------------------------------------------------
+  1          0.2248             9      0.3240 success → asset_8 (score=0.3331) asset_8
+  2          0.3331             7      0.0280 Grover failed — kept current   asset_8
+  3          0.3331             7      0.0280 Grover failed — kept current   asset_8
+  4          0.3331             7      0.0280 Grover failed — kept current   asset_8
+  5          0.3331             7      0.0280 Grover failed — kept current   asset_8
+  6          0.3331             7      0.0280 Grover failed — kept current   asset_8
+  7          0.3331             7      0.0280 Grover failed — kept current   asset_8
+  8          0.3331             7      0.0280 Grover failed — kept current   asset_8
+  9          0.3331             7      0.0280 Grover failed — kept current   asset_8
+  10         0.3331             7      0.0280 Grover failed — kept current   asset_8
+
+  Final : asset_8 (score=0.3331, reward=-1, ≠ argmax)
+  Oracle calls: 10 × 1 = 10  (argmax would cost 10)
+
+  Timestep t=90  |  k_DH=10  |  k_G_inner=1
+  All scores: asset_0=0.785  asset_1=0.541  asset_2=0.466  asset_3=0.357  asset_4=0.329  asset_5=0.343  asset_6=0.475  asset_7=0.443  asset_8=0.380  asset_9=0.637
+
+  Start : asset_3 (score=0.3567)
+  Argmax: asset_0 (score=0.7849)
+
+  Round   Threshold  M beating it  P(success) Outcome                        Current best
+  --------------------------------------------------------------------------------
+  1          0.3567             7      0.0280 Grover failed — kept current   asset_3
+  2          0.3567             7      0.0280 Grover failed — kept current   asset_3
+  3          0.3567             7      0.0280 Grover failed — kept current   asset_3
+  4          0.3567             7      0.0280 Grover failed — kept current   asset_3
+  5          0.3567             7      0.0280 success → asset_6 (score=0.4755) asset_6
+  6          0.4755             3      0.9720 success → asset_1 (score=0.5413) asset_1
+  7          0.5413             2      0.9680 success → asset_0 (score=0.7849) asset_0 ← ARGMAX
+  8          0.7849             0           — at maximum, stopping           asset_0 ✓
+
+  Final : asset_0 (score=0.7849, reward=+1, = argmax ✓)
+  Oracle calls: 10 × 1 = 10  (argmax would cost 10)
+
+
+======================================================================
+AGGREGATE SANITY CHECK  (all val timesteps, 100 trials each)
+======================================================================
+
+  Grover (τ=0.690, k_G=1):
+    Fraction of selections in passing set : 0.831 ± 0.031
+    Mean per-step reward                  : +0.5057 ± 0.0703
+
+  Argmax (always N=10 calls):
+    Mean per-step reward                  : +0.6923 ± 0.0000
+
+  Random (0 calls):
+    Mean per-step reward                  : +0.0466 ± 0.1070

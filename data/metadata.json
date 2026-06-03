@@ -1,0 +1,175 @@
+{
+  "seed": 42,
+  "T": 500,
+  "window": 10,
+  "splits": {
+    "train": [
+      0,
+      300
+    ],
+    "val": [
+      300,
+      400
+    ],
+    "test": [
+      400,
+      500
+    ]
+  },
+  "assets": [
+    {
+      "name": "asset_0",
+      "regime": "steady_uptrend",
+      "params": {
+        "p_up": 0.8
+      }
+    },
+    {
+      "name": "asset_1",
+      "regime": "staircase_uptrend",
+      "params": {
+        "phases": [
+          [
+            0,
+            80,
+            0.9
+          ],
+          [
+            80,
+            140,
+            0.52
+          ],
+          [
+            140,
+            230,
+            0.9
+          ],
+          [
+            230,
+            290,
+            0.52
+          ],
+          [
+            290,
+            390,
+            0.9
+          ],
+          [
+            390,
+            440,
+            0.52
+          ],
+          [
+            440,
+            500,
+            0.9
+          ]
+        ]
+      }
+    },
+    {
+      "name": "asset_2",
+      "regime": "steady_downtrend",
+      "params": {
+        "p_up": 0.2
+      }
+    },
+    {
+      "name": "asset_3",
+      "regime": "accel_downtrend",
+      "params": {
+        "phases": [
+          [
+            0,
+            150,
+            0.4
+          ],
+          [
+            150,
+            320,
+            0.24
+          ],
+          [
+            320,
+            500,
+            0.08
+          ]
+        ]
+      }
+    },
+    {
+      "name": "asset_4",
+      "regime": "oscillating",
+      "params": {
+        "noise": 0.05
+      }
+    },
+    {
+      "name": "asset_5",
+      "regime": "oscillating",
+      "params": {
+        "noise": 0.18
+      }
+    },
+    {
+      "name": "asset_6",
+      "regime": "random_walk",
+      "params": {
+        "p_up": 0.5
+      }
+    },
+    {
+      "name": "asset_7",
+      "regime": "random_walk",
+      "params": {
+        "p_up": 0.5
+      }
+    },
+    {
+      "name": "asset_8",
+      "regime": "mixed_regime",
+      "params": {
+        "phases": [
+          [
+            0,
+            200,
+            0.75
+          ],
+          [
+            200,
+            350,
+            0.25
+          ],
+          [
+            350,
+            500,
+            0.5
+          ]
+        ]
+      }
+    },
+    {
+      "name": "asset_9",
+      "regime": "mixed_regime",
+      "params": {
+        "phases": [
+          [
+            0,
+            150,
+            0.2
+          ],
+          [
+            150,
+            350,
+            0.75
+          ],
+          [
+            350,
+            500,
+            0.5
+          ]
+        ]
+      }
+    }
+  ]
+}

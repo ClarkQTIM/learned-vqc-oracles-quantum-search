@@ -1,0 +1,16 @@
+{
+  "epochs_trained": 18,
+  "best_val_loss": 0.589603,
+  "final_train_loss": 0.587788,
+  "test_accuracy": 70.7692,
+  "test_auc": 0.762941,
+  "config": {
+    "epochs": 20,
+    "lr": 0.01,
+    "batch_size": 32,
+    "layers": 4,
+    "patience": 8,
+    "csv": "data/assets.csv",
+    "save_dir": "results/syn/training"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "source": "Yahoo Finance (yfinance)",
+  "start": "2022-01-01",
+  "end": "2024-12-31",
+  "interval": "1d",
+  "T": 781,
+  "splits": {
+    "train": [
+      0,
+      468
+    ],
+    "val": [
+      468,
+      624
+    ],
+    "test": [
+      624,
+      781
+    ]
+  },
+  "assets": [
+    {
+      "index": 0,
+      "ticker": "USDARS=X",
+      "name": "USD/ARS",
+      "regime": "strong_trend"
+    },
+    {
+      "index": 1,
+      "ticker": "USDTRY=X",
+      "name": "USD/TRY",
+      "regime": "strong_trend"
+    },
+    {
+      "index": 2,
+      "ticker": "USDRUB=X",
+      "name": "USD/RUB",
+      "regime": "moderate_trend"
+    },
+    {
+      "index": 3,
+      "ticker": "USDJPY=X",
+      "name": "USD/JPY",
+      "regime": "moderate_trend"
+    },
+    {
+      "index": 4,
+      "ticker": "USDCHF=X",
+      "name": "USD/CHF",
+      "regime": "oscillating"
+    },
+    {
+      "index": 5,
+      "ticker": "EURUSD=X",
+      "name": "EUR/USD",
+      "regime": "oscillating"
+    },
+    {
+      "index": 6,
+      "ticker": "USDBRL=X",
+      "name": "USD/BRL",
+      "regime": "mixed_noisy"
+    },
+    {
+      "index": 7,
+      "ticker": "USDZAR=X",
+      "name": "USD/ZAR",
+      "regime": "mixed_noisy"
+    },
+    {
+      "index": 8,
+      "ticker": "USDCNY=X",
+      "name": "USD/CNY",
+      "regime": "mixed_noisy"
+    },
+    {
+      "index": 9,
+      "ticker": "GBPUSD=X",
+      "name": "GBP/USD",
+      "regime": "mixed_noisy"
+    }
+  ]
+}
